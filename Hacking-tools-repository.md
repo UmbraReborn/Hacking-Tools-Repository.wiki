@@ -13,10 +13,8 @@
 
 * Rogue Fake Access Points _(Phishing)_
 * Network Sniffing
-* DNS Spoofing
+* Spoofing (DNS, MAC Address)
 
 ### Misc
 
 * Dos Wireless Access Points
-* Spoofing MAC Address
-
