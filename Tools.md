@@ -11,4 +11,4 @@
 > Spoofing (DNS, MAC Address)
 >* [Ettercap](http://www.ettercap-project.org/downloads.html)
 >* [Macchanger](https://technitium.com/tmac/) _(Windows)_
->* [Without tool (Using commands)](https://www.wikihow.tech/Spoof-a-MAC-Address)
+>* [Using commands](https://www.wikihow.tech/Spoof-a-MAC-Address)
